@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:26:59.164220+00:00",
+ "updated": "2026-11-29T22:47:28.115101+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -29,7 +29,7 @@
    "why": [
     "-15 assigned",
     "-30 19 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $100",
     "-5 30 comments",
     "+10 1016 stars"
@@ -89,7 +89,7 @@
    "score": 30,
    "why": [
     "-30 32 attempt(s)",
-    "+8 12d since activity",
+    "+8 13d since activity",
     "+4 $25",
     "-12 76 comments",
     "+10 434 stars"
@@ -118,7 +118,7 @@
    "why": [
     "-25 someone attempting",
     "-30 24 attempt(s)",
-    "+8 15d since activity",
+    "+8 16d since activity",
     "+12 $250",
     "-12 60 comments",
     "+10 1574 stars",
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59356,
+   "stars": 59359,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -179,10 +179,10 @@
    "score": 5,
    "why": [
     "-27 3 attempt(s)",
-    "-8 165d since activity",
+    "-8 166d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59356 stars"
+    "-10 59359 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -190,7 +190,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59356,
+   "stars": 59359,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -212,7 +212,7 @@
     "+8 28d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59356 stars"
+    "-10 59359 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -220,7 +220,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33596,
+   "stars": 33597,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -242,7 +242,7 @@
     "+15 0d since activity",
     "+12 $250",
     "-12 208 comments",
-    "-10 33596 stars"
+    "-10 33597 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -297,7 +297,7 @@
    "why": [
     "-35 PR already submitted",
     "-30 68 attempt(s)",
-    "+8 11d since activity",
+    "+8 12d since activity",
     "+4 $30",
     "-12 123 comments",
     "+10 434 stars"
