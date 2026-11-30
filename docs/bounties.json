@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:47:28.115101+00:00",
+ "updated": "2026-11-30T03:53:19.783333+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -62,7 +62,7 @@
    "why": [
     "-15 assigned",
     "-30 28 attempt(s)",
-    "+15 1d since activity",
+    "+15 2d since activity",
     "+12 $100",
     "-12 42 comments",
     "+10 1016 stars"
@@ -148,7 +148,7 @@
    "why": [
     "-25 someone attempting",
     "-30 71 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $50",
     "-12 136 comments",
     "+10 434 stars"
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59359,
+   "stars": 59366,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -182,7 +182,7 @@
     "-8 166d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59359 stars"
+    "-10 59366 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -190,7 +190,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59359,
+   "stars": 59366,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -212,7 +212,7 @@
     "+8 28d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59359 stars"
+    "-10 59366 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -220,7 +220,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33597,
+   "stars": 33598,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -231,9 +231,9 @@
     "maintainer approved",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 208,
+   "comments": 209,
    "created_at": "2024-08-30T23:46:34Z",
-   "updated_at": "2026-11-29T08:36:56Z",
+   "updated_at": "2026-11-30T03:28:54Z",
    "assigned": false,
    "score": 1,
    "why": [
@@ -241,8 +241,8 @@
     "-30 105 attempt(s)",
     "+15 0d since activity",
     "+12 $250",
-    "-12 208 comments",
-    "-10 33597 stars"
+    "-12 209 comments",
+    "-10 33598 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -261,9 +261,9 @@
     "hacktoberfest",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 52,
+   "comments": 53,
    "created_at": "2023-10-02T13:16:21Z",
-   "updated_at": "2026-11-29T06:28:36Z",
+   "updated_at": "2026-11-30T03:33:21Z",
    "assigned": false,
    "score": 1,
    "why": [
@@ -272,7 +272,7 @@
     "-30 29 attempt(s)",
     "+15 0d since activity",
     "+4 $40",
-    "-12 52 comments"
+    "-12 53 comments"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
