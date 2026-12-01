@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:46:07.556722+00:00",
+ "updated": "2026-12-01T05:12:02.674717+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -29,7 +29,7 @@
    "why": [
     "-15 assigned",
     "-30 19 attempt(s)",
-    "+15 1d since activity",
+    "+15 2d since activity",
     "+12 $100",
     "-5 30 comments",
     "+10 1016 stars"
@@ -89,7 +89,7 @@
    "score": 30,
    "why": [
     "-30 32 attempt(s)",
-    "+8 13d since activity",
+    "+8 14d since activity",
     "+4 $25",
     "-12 76 comments",
     "+10 434 stars"
@@ -118,7 +118,7 @@
    "why": [
     "-25 someone attempting",
     "-30 25 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $250",
     "-12 59 comments",
     "+10 1574 stars",
@@ -148,7 +148,7 @@
    "why": [
     "-25 someone attempting",
     "-30 71 attempt(s)",
-    "+15 1d since activity",
+    "+15 2d since activity",
     "+12 $50",
     "-12 136 comments",
     "+10 434 stars"
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59379,
+   "stars": 59394,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -179,10 +179,10 @@
    "score": 5,
    "why": [
     "-27 3 attempt(s)",
-    "-8 166d since activity",
+    "-8 167d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59379 stars"
+    "-10 59394 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -190,7 +190,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59379,
+   "stars": 59394,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -209,10 +209,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 10 attempt(s)",
-    "+8 28d since activity",
+    "+8 29d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59379 stars"
+    "-10 59394 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -220,7 +220,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33604,
+   "stars": 33609,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -239,10 +239,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 105 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $250",
     "-12 209 comments",
-    "-10 33604 stars"
+    "-10 33609 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -254,25 +254,25 @@
    "watched": true,
    "amount": 40.0,
    "status": "claimed",
-   "attempts": 29,
+   "attempts": 30,
    "has_pr": true,
    "labels": [
     "enhancement",
     "hacktoberfest",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 53,
+   "comments": 54,
    "created_at": "2023-10-02T13:16:21Z",
-   "updated_at": "2026-11-30T03:33:21Z",
+   "updated_at": "2026-12-01T04:56:48Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
     "-25 someone attempting",
-    "-30 29 attempt(s)",
+    "-30 30 attempt(s)",
     "+15 0d since activity",
     "+4 $40",
-    "-12 53 comments"
+    "-12 54 comments"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -297,7 +297,7 @@
    "why": [
     "-35 PR already submitted",
     "-30 68 attempt(s)",
-    "+8 12d since activity",
+    "+8 13d since activity",
     "+4 $30",
     "-12 123 comments",
     "+10 434 stars"
