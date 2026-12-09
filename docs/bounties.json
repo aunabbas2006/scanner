@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:01:47.998661+00:00",
+ "updated": "2026-12-09T01:44:02.603427+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -56,7 +56,7 @@
    "score": 37,
    "why": [
     "-30 34 attempt(s)",
-    "+15 2d since activity",
+    "+15 3d since activity",
     "+4 $25",
     "-12 76 comments",
     "+10 435 stars"
@@ -118,7 +118,7 @@
    "why": [
     "-25 someone attempting",
     "-30 29 attempt(s)",
-    "+15 2d since activity",
+    "+15 3d since activity",
     "+12 $250",
     "-12 63 comments",
     "+10 1574 stars",
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59542,
+   "stars": 59551,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -179,10 +179,10 @@
    "score": 5,
    "why": [
     "-27 3 attempt(s)",
-    "-8 174d since activity",
+    "-8 175d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59542 stars"
+    "-10 59551 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -207,7 +207,7 @@
    "why": [
     "-35 PR already submitted",
     "-30 71 attempt(s)",
-    "+15 2d since activity",
+    "+15 3d since activity",
     "+4 $30",
     "-12 121 comments",
     "+10 435 stars"
@@ -218,7 +218,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59542,
+   "stars": 59551,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -240,7 +240,7 @@
     "+8 7d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59542 stars"
+    "-10 59551 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,11 +248,11 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33721,
+   "stars": 33722,
    "watched": true,
    "amount": 250.0,
    "status": "open",
-   "attempts": 106,
+   "attempts": 107,
    "has_pr": true,
    "labels": [
     "enhancement",
@@ -266,11 +266,11 @@
    "score": 1,
    "why": [
     "-35 PR already submitted",
-    "-30 106 attempt(s)",
-    "+15 4d since activity",
+    "-30 107 attempt(s)",
+    "+15 5d since activity",
     "+12 $250",
     "-12 211 comments",
-    "-10 33721 stars"
+    "-10 33722 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -298,7 +298,7 @@
     "-35 PR already submitted",
     "-25 someone attempting",
     "-30 33 attempt(s)",
-    "+15 2d since activity",
+    "+15 3d since activity",
     "+4 $40",
     "-12 58 comments"
    ],
