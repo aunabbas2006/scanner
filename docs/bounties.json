@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:44:02.603427+00:00",
+ "updated": "2026-12-09T13:41:43.546358+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -29,7 +29,7 @@
    "why": [
     "-15 assigned",
     "-30 20 attempt(s)",
-    "+15 5d since activity",
+    "+15 6d since activity",
     "+12 $100",
     "-5 31 comments",
     "+10 1016 stars"
@@ -89,7 +89,7 @@
    "why": [
     "-15 assigned",
     "-30 30 attempt(s)",
-    "+15 2d since activity",
+    "+15 3d since activity",
     "+12 $100",
     "-12 45 comments",
     "+10 1016 stars"
@@ -148,7 +148,7 @@
    "why": [
     "-25 someone attempting",
     "-30 74 attempt(s)",
-    "+15 1d since activity",
+    "+15 2d since activity",
     "+12 $50",
     "-12 140 comments",
     "+10 435 stars"
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59551,
+   "stars": 59570,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -182,7 +182,7 @@
     "-8 175d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59551 stars"
+    "-10 59570 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -218,7 +218,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59551,
+   "stars": 59570,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -237,10 +237,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 10 attempt(s)",
-    "+8 7d since activity",
+    "+8 8d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59551 stars"
+    "-10 59570 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,29 +248,29 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33722,
+   "stars": 33730,
    "watched": true,
    "amount": 250.0,
    "status": "open",
-   "attempts": 107,
+   "attempts": 108,
    "has_pr": true,
    "labels": [
     "enhancement",
     "maintainer approved",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 211,
+   "comments": 213,
    "created_at": "2024-08-30T23:46:34Z",
-   "updated_at": "2026-12-03T18:10:57Z",
+   "updated_at": "2026-12-09T12:33:12Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
-    "-30 107 attempt(s)",
-    "+15 5d since activity",
+    "-30 108 attempt(s)",
+    "+15 0d since activity",
     "+12 $250",
-    "-12 211 comments",
-    "-10 33722 stars"
+    "-12 213 comments",
+    "-10 33730 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
