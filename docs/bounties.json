@@ -1,41 +1,7 @@
 {
- "updated": "2026-12-10T04:36:22.823321+00:00",
+ "updated": "2026-12-10T20:13:25.223496+00:00",
  "new_count": 0,
  "bounties": [
-  {
-   "url": "https://github.com/revertinc/revert/issues/372",
-   "title": "[REVER-48] Workday Integration",
-   "repo": "revertinc/revert",
-   "stars": 1016,
-   "watched": true,
-   "amount": 100.0,
-   "status": "open",
-   "attempts": 20,
-   "has_pr": false,
-   "labels": [
-    "integration",
-    "feature",
-    "GitHub",
-    "Plane",
-    "none",
-    "ATS",
-    "\ud83d\udc8e Bounty"
-   ],
-   "comments": 31,
-   "created_at": "2023-11-20T07:09:27Z",
-   "updated_at": "2026-12-03T09:02:59Z",
-   "assigned": true,
-   "score": 37,
-   "why": [
-    "-15 assigned",
-    "-30 20 attempt(s)",
-    "+15 6d since activity",
-    "+12 $100",
-    "-5 31 comments",
-    "+10 1016 stars"
-   ],
-   "first_seen": "2026-09-09T18:00:32.627750+00:00"
-  },
   {
    "url": "https://github.com/arakoodev/EdgeChains/issues/279",
    "title": "BOUNTY: add support for Google Palm2 API in javascript/typescript",
@@ -97,6 +63,40 @@
    "first_seen": "2026-09-09T18:00:32.627750+00:00"
   },
   {
+   "url": "https://github.com/revertinc/revert/issues/372",
+   "title": "[REVER-48] Workday Integration",
+   "repo": "revertinc/revert",
+   "stars": 1016,
+   "watched": true,
+   "amount": 100.0,
+   "status": "open",
+   "attempts": 20,
+   "has_pr": false,
+   "labels": [
+    "integration",
+    "feature",
+    "GitHub",
+    "Plane",
+    "none",
+    "ATS",
+    "\ud83d\udc8e Bounty"
+   ],
+   "comments": 31,
+   "created_at": "2023-11-20T07:09:27Z",
+   "updated_at": "2026-12-03T09:02:59Z",
+   "assigned": true,
+   "score": 30,
+   "why": [
+    "-15 assigned",
+    "-30 20 attempt(s)",
+    "+8 7d since activity",
+    "+12 $100",
+    "-5 31 comments",
+    "+10 1016 stars"
+   ],
+   "first_seen": "2026-09-09T18:00:32.627750+00:00"
+  },
+  {
    "url": "https://github.com/getdozer/dozer/issues/1690",
    "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
    "repo": "getdozer/dozer",
@@ -118,7 +118,7 @@
    "why": [
     "-25 someone attempting",
     "-30 30 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $250",
     "-12 64 comments",
     "+10 1574 stars",
@@ -148,7 +148,7 @@
    "why": [
     "-25 someone attempting",
     "-30 75 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $50",
     "-12 141 comments",
     "+10 435 stars"
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59563,
+   "stars": 59577,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -182,7 +182,7 @@
     "-8 176d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59563 stars"
+    "-10 59577 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -207,7 +207,7 @@
    "why": [
     "-35 PR already submitted",
     "-30 72 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+4 $30",
     "-12 122 comments",
     "+10 435 stars"
@@ -218,7 +218,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59563,
+   "stars": 59577,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -237,10 +237,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 10 attempt(s)",
-    "+8 8d since activity",
+    "+8 9d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59563 stars"
+    "-10 59577 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,7 +248,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33736,
+   "stars": 33749,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -259,9 +259,9 @@
     "maintainer approved",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 213,
+   "comments": 214,
    "created_at": "2024-08-30T23:46:34Z",
-   "updated_at": "2026-12-09T12:33:12Z",
+   "updated_at": "2026-12-10T18:52:52Z",
    "assigned": false,
    "score": 1,
    "why": [
@@ -269,8 +269,8 @@
     "-30 108 attempt(s)",
     "+15 0d since activity",
     "+12 $250",
-    "-12 213 comments",
-    "-10 33736 stars"
+    "-12 214 comments",
+    "-10 33749 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -298,7 +298,7 @@
     "-35 PR already submitted",
     "-25 someone attempting",
     "-30 34 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+4 $40",
     "-12 59 comments"
    ],
