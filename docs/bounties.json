@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-10T20:13:25.223496+00:00",
+ "updated": "2026-12-11T10:15:03.999807+00:00",
  "new_count": 0,
  "bounties": [
+  {
+   "url": "https://github.com/revertinc/revert/issues/372",
+   "title": "[REVER-48] Workday Integration",
+   "repo": "revertinc/revert",
+   "stars": 1016,
+   "watched": true,
+   "amount": 100.0,
+   "status": "open",
+   "attempts": 21,
+   "has_pr": false,
+   "labels": [
+    "integration",
+    "feature",
+    "GitHub",
+    "Plane",
+    "none",
+    "ATS",
+    "\ud83d\udc8e Bounty"
+   ],
+   "comments": 32,
+   "created_at": "2023-11-20T07:09:27Z",
+   "updated_at": "2026-12-11T07:52:21Z",
+   "assigned": true,
+   "score": 37,
+   "why": [
+    "-15 assigned",
+    "-30 21 attempt(s)",
+    "+15 0d since activity",
+    "+12 $100",
+    "-5 32 comments",
+    "+10 1016 stars"
+   ],
+   "first_seen": "2026-09-09T18:00:32.627750+00:00"
+  },
   {
    "url": "https://github.com/arakoodev/EdgeChains/issues/279",
    "title": "BOUNTY: add support for Google Palm2 API in javascript/typescript",
@@ -22,7 +56,7 @@
    "score": 37,
    "why": [
     "-30 35 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+4 $25",
     "-12 79 comments",
     "+10 435 stars"
@@ -37,7 +71,7 @@
    "watched": true,
    "amount": 100.0,
    "status": "open",
-   "attempts": 32,
+   "attempts": 33,
    "has_pr": false,
    "labels": [
     "integration",
@@ -47,51 +81,17 @@
     "ATS",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 47,
+   "comments": 48,
    "created_at": "2024-04-29T11:50:14Z",
-   "updated_at": "2026-12-10T00:38:23Z",
+   "updated_at": "2026-12-11T07:11:49Z",
    "assigned": true,
    "score": 30,
    "why": [
     "-15 assigned",
-    "-30 32 attempt(s)",
+    "-30 33 attempt(s)",
     "+15 0d since activity",
     "+12 $100",
-    "-12 47 comments",
-    "+10 1016 stars"
-   ],
-   "first_seen": "2026-09-09T18:00:32.627750+00:00"
-  },
-  {
-   "url": "https://github.com/revertinc/revert/issues/372",
-   "title": "[REVER-48] Workday Integration",
-   "repo": "revertinc/revert",
-   "stars": 1016,
-   "watched": true,
-   "amount": 100.0,
-   "status": "open",
-   "attempts": 20,
-   "has_pr": false,
-   "labels": [
-    "integration",
-    "feature",
-    "GitHub",
-    "Plane",
-    "none",
-    "ATS",
-    "\ud83d\udc8e Bounty"
-   ],
-   "comments": 31,
-   "created_at": "2023-11-20T07:09:27Z",
-   "updated_at": "2026-12-03T09:02:59Z",
-   "assigned": true,
-   "score": 30,
-   "why": [
-    "-15 assigned",
-    "-30 20 attempt(s)",
-    "+8 7d since activity",
-    "+12 $100",
-    "-5 31 comments",
+    "-12 48 comments",
     "+10 1016 stars"
    ],
    "first_seen": "2026-09-09T18:00:32.627750+00:00"
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59577,
+   "stars": 59587,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -179,10 +179,10 @@
    "score": 5,
    "why": [
     "-27 3 attempt(s)",
-    "-8 176d since activity",
+    "-8 177d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59577 stars"
+    "-10 59587 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -218,7 +218,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59577,
+   "stars": 59587,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -240,7 +240,7 @@
     "+8 9d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59577 stars"
+    "-10 59587 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,29 +248,29 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33749,
+   "stars": 33755,
    "watched": true,
    "amount": 250.0,
    "status": "open",
-   "attempts": 108,
+   "attempts": 109,
    "has_pr": true,
    "labels": [
     "enhancement",
     "maintainer approved",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 214,
+   "comments": 215,
    "created_at": "2024-08-30T23:46:34Z",
-   "updated_at": "2026-12-10T18:52:52Z",
+   "updated_at": "2026-12-10T20:58:11Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
-    "-30 108 attempt(s)",
+    "-30 109 attempt(s)",
     "+15 0d since activity",
     "+12 $250",
-    "-12 214 comments",
-    "-10 33749 stars"
+    "-12 215 comments",
+    "-10 33755 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
