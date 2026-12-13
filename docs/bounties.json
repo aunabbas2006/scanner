@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:41:51.642663+00:00",
+ "updated": "2026-12-13T07:45:50.659884+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -17,7 +17,7 @@
    ],
    "comments": 2,
    "created_at": "2026-12-12T00:04:07Z",
-   "updated_at": "2026-12-12T00:34:15Z",
+   "updated_at": "2026-12-12T22:53:35Z",
    "assigned": false,
    "score": 97,
    "why": [
@@ -82,7 +82,7 @@
    "score": 37,
    "why": [
     "-30 35 attempt(s)",
-    "+15 2d since activity",
+    "+15 3d since activity",
     "+4 $25",
     "-12 79 comments",
     "+10 435 stars"
@@ -115,7 +115,7 @@
    "why": [
     "-15 assigned",
     "-30 33 attempt(s)",
-    "+15 1d since activity",
+    "+15 2d since activity",
     "+12 $100",
     "-12 48 comments",
     "+10 1016 stars"
@@ -160,7 +160,7 @@
    "watched": true,
    "amount": 50.0,
    "status": "claimed",
-   "attempts": 75,
+   "attempts": 76,
    "has_pr": false,
    "labels": [
     "\ud83d\udc8e Bounty",
@@ -168,13 +168,13 @@
    ],
    "comments": 141,
    "created_at": "2023-12-03T09:33:28Z",
-   "updated_at": "2026-12-09T14:28:26Z",
+   "updated_at": "2026-12-13T03:42:45Z",
    "assigned": false,
    "score": 20,
    "why": [
     "-25 someone attempting",
-    "-30 75 attempt(s)",
-    "+15 3d since activity",
+    "-30 76 attempt(s)",
+    "+15 0d since activity",
     "+12 $50",
     "-12 141 comments",
     "+10 435 stars"
@@ -185,7 +185,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59603,
+   "stars": 59607,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -205,10 +205,10 @@
    "score": 5,
    "why": [
     "-27 3 attempt(s)",
-    "-8 178d since activity",
+    "-8 179d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59603 stars"
+    "-10 59607 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -244,7 +244,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59603,
+   "stars": 59607,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -266,7 +266,7 @@
     "+8 11d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59603 stars"
+    "-10 59607 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -274,7 +274,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33764,
+   "stars": 33773,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -296,7 +296,7 @@
     "+15 1d since activity",
     "+12 $250",
     "-12 216 comments",
-    "-10 33764 stars"
+    "-10 33773 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
