@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T10:42:44.219450+00:00",
+ "updated": "2026-12-15T07:58:45.403517+00:00",
  "new_count": 0,
  "bounties": [
   {
    "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
    "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
    "repo": "Ikalus1988/MisakaNet",
-   "stars": 570,
+   "stars": 546,
    "watched": false,
    "amount": 75.0,
    "status": "open",
@@ -21,10 +21,10 @@
    "assigned": false,
    "score": 97,
    "why": [
-    "+15 1d since activity",
+    "+15 2d since activity",
     "+12 $75",
     "+10 2 comments",
-    "+10 570 stars"
+    "+10 546 stars"
    ],
    "first_seen": "2026-12-12T03:24:28.021995+00:00"
   },
@@ -36,7 +36,7 @@
    "watched": true,
    "amount": 100.0,
    "status": "open",
-   "attempts": 21,
+   "attempts": 22,
    "has_pr": false,
    "labels": [
     "integration",
@@ -47,17 +47,17 @@
     "ATS",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 32,
+   "comments": 33,
    "created_at": "2023-11-20T07:09:27Z",
-   "updated_at": "2026-12-11T07:52:21Z",
+   "updated_at": "2026-12-15T01:23:10Z",
    "assigned": true,
    "score": 37,
    "why": [
     "-15 assigned",
-    "-30 21 attempt(s)",
-    "+15 3d since activity",
+    "-30 22 attempt(s)",
+    "+15 0d since activity",
     "+12 $100",
-    "-5 32 comments",
+    "-5 33 comments",
     "+10 1016 stars"
    ],
    "first_seen": "2026-09-09T18:00:32.627750+00:00"
@@ -82,7 +82,7 @@
    "score": 37,
    "why": [
     "-30 34 attempt(s)",
-    "+15 4d since activity",
+    "+15 5d since activity",
     "+4 $25",
     "-12 79 comments",
     "+10 435 stars"
@@ -115,7 +115,7 @@
    "why": [
     "-15 assigned",
     "-30 33 attempt(s)",
-    "+15 3d since activity",
+    "+15 4d since activity",
     "+12 $100",
     "-12 48 comments",
     "+10 1016 stars"
@@ -144,7 +144,7 @@
    "why": [
     "-25 someone attempting",
     "-30 30 attempt(s)",
-    "+15 4d since activity",
+    "+15 5d since activity",
     "+12 $250",
     "-12 64 comments",
     "+10 1574 stars",
@@ -202,7 +202,7 @@
    "why": [
     "-35 PR already submitted",
     "-30 72 attempt(s)",
-    "+15 4d since activity",
+    "+15 5d since activity",
     "+4 $30",
     "-12 122 comments",
     "+10 435 stars"
@@ -213,7 +213,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59624,
+   "stars": 59644,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -232,10 +232,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 10 attempt(s)",
-    "+8 12d since activity",
+    "+8 13d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59624 stars"
+    "-10 59644 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -243,7 +243,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59624,
+   "stars": 59644,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -263,10 +263,10 @@
    "score": 1,
    "why": [
     "-27 3 attempt(s)",
-    "-15 180d since activity",
+    "-15 181d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59624 stars"
+    "-10 59644 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -274,7 +274,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33786,
+   "stars": 33793,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -296,7 +296,7 @@
     "+15 0d since activity",
     "+12 $250",
     "-12 217 comments",
-    "-10 33786 stars"
+    "-10 33793 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
