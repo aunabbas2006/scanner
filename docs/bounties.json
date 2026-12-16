@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:58:45.403517+00:00",
+ "updated": "2026-12-16T03:28:41.280488+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -21,7 +21,7 @@
    "assigned": false,
    "score": 97,
    "why": [
-    "+15 2d since activity",
+    "+15 3d since activity",
     "+12 $75",
     "+10 2 comments",
     "+10 546 stars"
@@ -55,7 +55,7 @@
    "why": [
     "-15 assigned",
     "-30 22 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $100",
     "-5 33 comments",
     "+10 1016 stars"
@@ -144,7 +144,7 @@
    "why": [
     "-25 someone attempting",
     "-30 30 attempt(s)",
-    "+15 5d since activity",
+    "+15 6d since activity",
     "+12 $250",
     "-12 64 comments",
     "+10 1574 stars",
@@ -174,7 +174,7 @@
    "why": [
     "-25 someone attempting",
     "-30 78 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $50",
     "-12 142 comments",
     "+10 435 stars"
@@ -202,7 +202,7 @@
    "why": [
     "-35 PR already submitted",
     "-30 72 attempt(s)",
-    "+15 5d since activity",
+    "+15 6d since activity",
     "+4 $30",
     "-12 122 comments",
     "+10 435 stars"
@@ -213,7 +213,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59644,
+   "stars": 59658,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -232,10 +232,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 10 attempt(s)",
-    "+8 13d since activity",
+    "+8 14d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59644 stars"
+    "-10 59658 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -243,7 +243,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59644,
+   "stars": 59658,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -263,10 +263,10 @@
    "score": 1,
    "why": [
     "-27 3 attempt(s)",
-    "-15 181d since activity",
+    "-15 182d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59644 stars"
+    "-10 59658 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -274,7 +274,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33793,
+   "stars": 33812,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -285,9 +285,9 @@
     "maintainer approved",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 217,
+   "comments": 218,
    "created_at": "2024-08-30T23:46:34Z",
-   "updated_at": "2026-12-14T08:57:57Z",
+   "updated_at": "2026-12-15T21:39:25Z",
    "assigned": false,
    "score": 1,
    "why": [
@@ -295,8 +295,8 @@
     "-30 110 attempt(s)",
     "+15 0d since activity",
     "+12 $250",
-    "-12 217 comments",
-    "-10 33793 stars"
+    "-12 218 comments",
+    "-10 33812 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -308,25 +308,25 @@
    "watched": true,
    "amount": 40.0,
    "status": "claimed",
-   "attempts": 34,
+   "attempts": 35,
    "has_pr": true,
    "labels": [
     "enhancement",
     "hacktoberfest",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 60,
+   "comments": 61,
    "created_at": "2023-10-02T13:16:21Z",
-   "updated_at": "2026-12-11T10:23:01Z",
+   "updated_at": "2026-12-15T18:17:30Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
     "-25 someone attempting",
-    "-30 34 attempt(s)",
-    "+15 3d since activity",
+    "-30 35 attempt(s)",
+    "+15 0d since activity",
     "+4 $40",
-    "-12 60 comments"
+    "-12 61 comments"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   }
