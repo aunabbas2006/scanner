@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-16T14:44:37.057287+00:00",
+ "updated": "2026-12-16T22:23:03.341108+00:00",
  "new_count": 0,
  "bounties": [
-  {
-   "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
-   "title": "[Bounty] `assistant installed python` \u2014 answer 2 linked question(s)",
-   "repo": "Ikalus1988/MisakaNet",
-   "stars": 547,
-   "watched": false,
-   "amount": 75.0,
-   "status": "open",
-   "attempts": 0,
-   "has_pr": false,
-   "labels": [
-    "bounty"
-   ],
-   "comments": 2,
-   "created_at": "2026-12-12T00:04:07Z",
-   "updated_at": "2026-12-12T22:53:35Z",
-   "assigned": false,
-   "score": 97,
-   "why": [
-    "+15 3d since activity",
-    "+12 $75",
-    "+10 2 comments",
-    "+10 547 stars"
-   ],
-   "first_seen": "2026-12-12T03:24:28.021995+00:00"
-  },
   {
    "url": "https://github.com/revertinc/revert/issues/372",
    "title": "[REVER-48] Workday Integration",
@@ -130,23 +104,23 @@
    "watched": true,
    "amount": 250.0,
    "status": "claimed",
-   "attempts": 30,
+   "attempts": 31,
    "has_pr": false,
    "labels": [
     "documentation",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 64,
+   "comments": 65,
    "created_at": "2023-06-28T14:11:53Z",
-   "updated_at": "2026-12-09T14:27:52Z",
+   "updated_at": "2026-12-16T16:21:18Z",
    "assigned": false,
-   "score": 21,
+   "score": 28,
    "why": [
     "-25 someone attempting",
-    "-30 30 attempt(s)",
-    "+8 7d since activity",
+    "-30 31 attempt(s)",
+    "+15 0d since activity",
     "+12 $250",
-    "-12 64 comments",
+    "-12 65 comments",
     "+10 1574 stars",
     "+8 beginner-friendly label"
    ],
@@ -185,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59663,
+   "stars": 59668,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -207,7 +181,7 @@
     "+8 15d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59663 stars"
+    "-10 59668 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -215,7 +189,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59663,
+   "stars": 59668,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -235,10 +209,10 @@
    "score": 1,
    "why": [
     "-27 3 attempt(s)",
-    "-15 182d since activity",
+    "-15 183d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59663 stars"
+    "-10 59668 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -246,7 +220,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33828,
+   "stars": 33836,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -265,10 +239,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 110 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $250",
     "-12 218 comments",
-    "-10 33828 stars"
+    "-10 33836 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -296,7 +270,7 @@
     "-35 PR already submitted",
     "-25 someone attempting",
     "-30 35 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+4 $40",
     "-12 61 comments"
    ],
