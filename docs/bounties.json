@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:39:15.869838+00:00",
+ "updated": "2026-12-19T18:50:16.755485+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -220,7 +220,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33858,
+   "stars": 33860,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -242,7 +242,7 @@
     "+15 0d since activity",
     "+12 $250",
     "-12 223 comments",
-    "-10 33858 stars"
+    "-10 33860 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
