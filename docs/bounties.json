@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:50:59.725445+00:00",
+ "updated": "2026-12-20T22:59:59.224402+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59723,
+   "stars": 59725,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -181,7 +181,7 @@
     "+8 19d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59723 stars"
+    "-10 59725 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -189,7 +189,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59723,
+   "stars": 59725,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -209,10 +209,10 @@
    "score": 1,
    "why": [
     "-27 3 attempt(s)",
-    "-15 186d since activity",
+    "-15 187d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59723 stars"
+    "-10 59725 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -220,7 +220,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33868,
+   "stars": 33871,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -242,7 +242,7 @@
     "+15 0d since activity",
     "+12 $250",
     "-12 225 comments",
-    "-10 33868 stars"
+    "-10 33871 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
