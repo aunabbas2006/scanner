@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:32:03.276561+00:00",
+ "updated": "2026-12-25T09:31:11.147783+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -64,36 +64,6 @@
    "first_seen": "2026-09-09T18:00:32.627750+00:00"
   },
   {
-   "url": "https://github.com/getdozer/dozer/issues/1690",
-   "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
-   "repo": "getdozer/dozer",
-   "stars": 1574,
-   "watched": true,
-   "amount": 250.0,
-   "status": "claimed",
-   "attempts": 31,
-   "has_pr": false,
-   "labels": [
-    "documentation",
-    "\ud83d\udc8e Bounty"
-   ],
-   "comments": 66,
-   "created_at": "2023-06-28T14:11:53Z",
-   "updated_at": "2026-12-18T06:18:28Z",
-   "assigned": false,
-   "score": 28,
-   "why": [
-    "-25 someone attempting",
-    "-30 31 attempt(s)",
-    "+15 6d since activity",
-    "+12 $250",
-    "-12 66 comments",
-    "+10 1574 stars",
-    "+8 beginner-friendly label"
-   ],
-   "first_seen": "2026-08-31T13:54:38.791784+00:00"
-  },
-  {
    "url": "https://github.com/revertinc/revert/issues/551",
    "title": "[REVER-51] Workable Integration",
    "repo": "revertinc/revert",
@@ -119,12 +89,42 @@
    "why": [
     "-15 assigned",
     "-30 33 attempt(s)",
-    "+8 13d since activity",
+    "+8 14d since activity",
     "+12 $100",
     "-12 48 comments",
     "+10 1016 stars"
    ],
    "first_seen": "2026-09-09T18:00:32.627750+00:00"
+  },
+  {
+   "url": "https://github.com/getdozer/dozer/issues/1690",
+   "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
+   "repo": "getdozer/dozer",
+   "stars": 1574,
+   "watched": true,
+   "amount": 250.0,
+   "status": "claimed",
+   "attempts": 31,
+   "has_pr": false,
+   "labels": [
+    "documentation",
+    "\ud83d\udc8e Bounty"
+   ],
+   "comments": 66,
+   "created_at": "2023-06-28T14:11:53Z",
+   "updated_at": "2026-12-18T06:18:28Z",
+   "assigned": false,
+   "score": 21,
+   "why": [
+    "-25 someone attempting",
+    "-30 31 attempt(s)",
+    "+8 7d since activity",
+    "+12 $250",
+    "-12 66 comments",
+    "+10 1574 stars",
+    "+8 beginner-friendly label"
+   ],
+   "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
   {
    "url": "https://github.com/arakoodev/EdgeChains/issues/290",
@@ -187,7 +187,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59829,
+   "stars": 59836,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -209,7 +209,7 @@
     "+8 23d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59829 stars"
+    "-10 59836 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -217,7 +217,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59829,
+   "stars": 59836,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -240,7 +240,7 @@
     "-15 191d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59829 stars"
+    "-10 59836 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,7 +248,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33920,
+   "stars": 33924,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -270,7 +270,7 @@
     "+15 1d since activity",
     "+12 $250",
     "-12 225 comments",
-    "-10 33920 stars"
+    "-10 33924 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
