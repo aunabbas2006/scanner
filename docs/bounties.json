@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:48:05.109310+00:00",
+ "updated": "2026-12-26T01:58:08.178483+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -56,7 +56,7 @@
    "why": [
     "-15 assigned",
     "-30 22 attempt(s)",
-    "+8 10d since activity",
+    "+8 11d since activity",
     "+12 $100",
     "-5 33 comments",
     "+10 1016 stars"
@@ -187,7 +187,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59842,
+   "stars": 59844,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -209,7 +209,7 @@
     "+8 24d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59842 stars"
+    "-10 59844 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -217,7 +217,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59842,
+   "stars": 59844,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -240,7 +240,7 @@
     "-15 192d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59842 stars"
+    "-10 59844 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,7 +248,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33929,
+   "stars": 33930,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -270,7 +270,7 @@
     "+15 2d since activity",
     "+12 $250",
     "-12 225 comments",
-    "-10 33929 stars"
+    "-10 33930 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -282,25 +282,25 @@
    "watched": true,
    "amount": 40.0,
    "status": "claimed",
-   "attempts": 36,
+   "attempts": 37,
    "has_pr": true,
    "labels": [
     "enhancement",
     "hacktoberfest",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 62,
+   "comments": 63,
    "created_at": "2023-10-02T13:16:21Z",
-   "updated_at": "2026-12-23T14:57:56Z",
+   "updated_at": "2026-12-26T00:02:56Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
     "-25 someone attempting",
-    "-30 36 attempt(s)",
-    "+15 2d since activity",
+    "-30 37 attempt(s)",
+    "+15 0d since activity",
     "+4 $40",
-    "-12 62 comments"
+    "-12 63 comments"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   }
