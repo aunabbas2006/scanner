@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:02:01.357343+00:00",
+ "updated": "2026-12-27T23:38:11.467845+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -187,7 +187,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59883,
+   "stars": 59886,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -209,7 +209,7 @@
     "+8 26d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59883 stars"
+    "-10 59886 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -217,7 +217,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59883,
+   "stars": 59886,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -237,10 +237,10 @@
    "score": 1,
    "why": [
     "-27 3 attempt(s)",
-    "-15 193d since activity",
+    "-15 194d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59883 stars"
+    "-10 59886 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,29 +248,29 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33951,
+   "stars": 33953,
    "watched": true,
    "amount": 250.0,
    "status": "open",
-   "attempts": 113,
+   "attempts": 114,
    "has_pr": true,
    "labels": [
     "enhancement",
     "maintainer approved",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 226,
+   "comments": 227,
    "created_at": "2024-08-30T23:46:34Z",
-   "updated_at": "2026-12-27T18:34:57Z",
+   "updated_at": "2026-12-27T20:09:32Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
-    "-30 113 attempt(s)",
+    "-30 114 attempt(s)",
     "+15 0d since activity",
     "+12 $250",
-    "-12 226 comments",
-    "-10 33951 stars"
+    "-12 227 comments",
+    "-10 33953 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -282,25 +282,25 @@
    "watched": true,
    "amount": 40.0,
    "status": "claimed",
-   "attempts": 37,
+   "attempts": 38,
    "has_pr": true,
    "labels": [
     "enhancement",
     "hacktoberfest",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 63,
+   "comments": 64,
    "created_at": "2023-10-02T13:16:21Z",
-   "updated_at": "2026-12-26T00:02:56Z",
+   "updated_at": "2026-12-27T21:09:02Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
     "-25 someone attempting",
-    "-30 37 attempt(s)",
-    "+15 1d since activity",
+    "-30 38 attempt(s)",
+    "+15 0d since activity",
     "+4 $40",
-    "-12 63 comments"
+    "-12 64 comments"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   }
