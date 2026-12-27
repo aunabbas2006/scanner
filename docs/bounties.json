@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:42:10.758528+00:00",
+ "updated": "2026-12-27T20:02:01.357343+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -187,7 +187,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59876,
+   "stars": 59883,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -209,7 +209,7 @@
     "+8 26d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59876 stars"
+    "-10 59883 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -217,7 +217,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59876,
+   "stars": 59883,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -240,7 +240,7 @@
     "-15 193d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59876 stars"
+    "-10 59883 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,29 +248,29 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33948,
+   "stars": 33951,
    "watched": true,
    "amount": 250.0,
    "status": "open",
-   "attempts": 112,
+   "attempts": 113,
    "has_pr": true,
    "labels": [
     "enhancement",
     "maintainer approved",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 225,
+   "comments": 226,
    "created_at": "2024-08-30T23:46:34Z",
-   "updated_at": "2026-12-23T14:24:47Z",
+   "updated_at": "2026-12-27T18:34:57Z",
    "assigned": false,
    "score": 1,
    "why": [
     "-35 PR already submitted",
-    "-30 112 attempt(s)",
-    "+15 4d since activity",
+    "-30 113 attempt(s)",
+    "+15 0d since activity",
     "+12 $250",
-    "-12 225 comments",
-    "-10 33948 stars"
+    "-12 226 comments",
+    "-10 33951 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
