@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T23:38:11.467845+00:00",
+ "updated": "2026-12-28T03:19:17.569990+00:00",
  "new_count": 0,
  "bounties": [
   {
    "url": "https://github.com/arakoodev/EdgeChains/issues/279",
    "title": "BOUNTY: add support for Google Palm2 API in javascript/typescript",
    "repo": "arakoodev/EdgeChains",
-   "stars": 435,
+   "stars": 436,
    "watched": true,
    "amount": 25.0,
    "status": "open",
@@ -25,7 +25,7 @@
     "+15 4d since activity",
     "+4 $25",
     "-12 79 comments",
-    "+10 435 stars"
+    "+10 436 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -56,12 +56,42 @@
    "why": [
     "-15 assigned",
     "-30 22 attempt(s)",
-    "+8 12d since activity",
+    "+8 13d since activity",
     "+12 $100",
     "-5 33 comments",
     "+10 1016 stars"
    ],
    "first_seen": "2026-09-09T18:00:32.627750+00:00"
+  },
+  {
+   "url": "https://github.com/getdozer/dozer/issues/1690",
+   "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
+   "repo": "getdozer/dozer",
+   "stars": 1574,
+   "watched": true,
+   "amount": 250.0,
+   "status": "claimed",
+   "attempts": 32,
+   "has_pr": false,
+   "labels": [
+    "documentation",
+    "\ud83d\udc8e Bounty"
+   ],
+   "comments": 67,
+   "created_at": "2023-06-28T14:11:53Z",
+   "updated_at": "2026-12-28T00:25:36Z",
+   "assigned": false,
+   "score": 28,
+   "why": [
+    "-25 someone attempting",
+    "-30 32 attempt(s)",
+    "+15 0d since activity",
+    "+12 $250",
+    "-12 67 comments",
+    "+10 1574 stars",
+    "+8 beginner-friendly label"
+   ],
+   "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
   {
    "url": "https://github.com/revertinc/revert/issues/551",
@@ -97,40 +127,10 @@
    "first_seen": "2026-09-09T18:00:32.627750+00:00"
   },
   {
-   "url": "https://github.com/getdozer/dozer/issues/1690",
-   "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
-   "repo": "getdozer/dozer",
-   "stars": 1574,
-   "watched": true,
-   "amount": 250.0,
-   "status": "claimed",
-   "attempts": 31,
-   "has_pr": false,
-   "labels": [
-    "documentation",
-    "\ud83d\udc8e Bounty"
-   ],
-   "comments": 66,
-   "created_at": "2023-06-28T14:11:53Z",
-   "updated_at": "2026-12-18T06:18:28Z",
-   "assigned": false,
-   "score": 21,
-   "why": [
-    "-25 someone attempting",
-    "-30 31 attempt(s)",
-    "+8 9d since activity",
-    "+12 $250",
-    "-12 66 comments",
-    "+10 1574 stars",
-    "+8 beginner-friendly label"
-   ],
-   "first_seen": "2026-08-31T13:54:38.791784+00:00"
-  },
-  {
    "url": "https://github.com/arakoodev/EdgeChains/issues/290",
    "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
    "repo": "arakoodev/EdgeChains",
-   "stars": 435,
+   "stars": 436,
    "watched": true,
    "amount": 50.0,
    "status": "claimed",
@@ -151,7 +151,7 @@
     "+15 4d since activity",
     "+12 $50",
     "-12 147 comments",
-    "+10 435 stars"
+    "+10 436 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -159,7 +159,7 @@
    "url": "https://github.com/arakoodev/EdgeChains/issues/273",
    "title": "BOUNTY: add support for qdrant vector database in javascript sdk",
    "repo": "arakoodev/EdgeChains",
-   "stars": 435,
+   "stars": 436,
    "watched": true,
    "amount": 30.0,
    "status": "open",
@@ -179,7 +179,7 @@
     "+15 4d since activity",
     "+4 $30",
     "-12 122 comments",
-    "+10 435 stars"
+    "+10 436 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -187,7 +187,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59886,
+   "stars": 59888,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -209,7 +209,7 @@
     "+8 26d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59886 stars"
+    "-10 59888 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -217,7 +217,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59886,
+   "stars": 59888,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -240,7 +240,7 @@
     "-15 194d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59886 stars"
+    "-10 59888 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -248,7 +248,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33953,
+   "stars": 33955,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -270,7 +270,7 @@
     "+15 0d since activity",
     "+12 $250",
     "-12 227 comments",
-    "-10 33953 stars"
+    "-10 33955 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
