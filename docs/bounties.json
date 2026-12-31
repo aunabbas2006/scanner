@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:01:33.718963+00:00",
+ "updated": "2026-12-31T17:47:19.450849+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -56,7 +56,7 @@
    "score": 30,
    "why": [
     "-30 35 attempt(s)",
-    "+8 7d since activity",
+    "+8 8d since activity",
     "+4 $25",
     "-12 79 comments",
     "+10 436 stars"
@@ -159,7 +159,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59952,
+   "stars": 59961,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -178,10 +178,9 @@
    "why": [
     "-35 PR already submitted",
     "-30 10 attempt(s)",
-    "+8 29d since activity",
     "+6 $300",
     "-12 121 comments",
-    "-10 59952 stars"
+    "-10 59961 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -189,7 +188,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59952,
+   "stars": 59961,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -212,7 +211,7 @@
     "-15 197d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59952 stars"
+    "-10 59961 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -297,7 +296,7 @@
    "why": [
     "-35 PR already submitted",
     "-30 73 attempt(s)",
-    "+8 7d since activity",
+    "+8 8d since activity",
     "+4 $30",
     "-12 122 comments",
     "+10 436 stars"
