@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:25:01.063169+00:00",
+ "updated": "2027-01-02T14:44:41.362858+00:00",
  "new_count": 0,
  "bounties": [
   {
@@ -56,7 +56,7 @@
    "score": 30,
    "why": [
     "-30 35 attempt(s)",
-    "+8 9d since activity",
+    "+8 10d since activity",
     "+4 $25",
     "-12 79 comments",
     "+10 436 stars"
@@ -156,10 +156,38 @@
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
   {
+   "url": "https://github.com/arakoodev/EdgeChains/issues/273",
+   "title": "BOUNTY: add support for qdrant vector database in javascript sdk",
+   "repo": "arakoodev/EdgeChains",
+   "stars": 436,
+   "watched": true,
+   "amount": 30.0,
+   "status": "open",
+   "attempts": 73,
+   "has_pr": true,
+   "labels": [
+    "\ud83d\udc8e Bounty"
+   ],
+   "comments": 123,
+   "created_at": "2023-11-26T19:15:36Z",
+   "updated_at": "2027-01-02T12:35:32Z",
+   "assigned": false,
+   "score": 2,
+   "why": [
+    "-35 PR already submitted",
+    "-30 73 attempt(s)",
+    "+15 0d since activity",
+    "+4 $30",
+    "-12 123 comments",
+    "+10 436 stars"
+   ],
+   "first_seen": "2026-10-14T06:44:20.805207+00:00"
+  },
+  {
    "url": "https://github.com/go-gitea/gitea/issues/4898",
    "title": "Add inline comments on commits",
    "repo": "go-gitea/gitea",
-   "stars": 59985,
+   "stars": 59991,
    "watched": true,
    "amount": 300.0,
    "status": "open",
@@ -180,7 +208,7 @@
     "-30 10 attempt(s)",
     "+6 $300",
     "-12 121 comments",
-    "-10 59985 stars"
+    "-10 59991 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -188,7 +216,7 @@
    "url": "https://github.com/go-gitea/gitea/issues/1872",
    "title": "Subgroups in Gitea",
    "repo": "go-gitea/gitea",
-   "stars": 59985,
+   "stars": 59991,
    "watched": true,
    "amount": 100.0,
    "status": "open",
@@ -211,7 +239,7 @@
     "-15 199d since activity",
     "+12 $100",
     "-12 129 comments",
-    "-10 59985 stars"
+    "-10 59991 stars"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
   },
@@ -219,7 +247,7 @@
    "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
    "title": "Jira Service Management Connector",
    "repo": "onyx-dot-app/onyx",
-   "stars": 33982,
+   "stars": 33985,
    "watched": true,
    "amount": 250.0,
    "status": "open",
@@ -238,10 +266,10 @@
    "why": [
     "-35 PR already submitted",
     "-30 117 attempt(s)",
-    "+15 0d since activity",
+    "+15 1d since activity",
     "+12 $250",
     "-12 230 comments",
-    "-10 33982 stars"
+    "-10 33985 stars"
    ],
    "first_seen": "2026-10-14T06:44:20.805207+00:00"
   },
@@ -260,9 +288,9 @@
     "hacktoberfest",
     "\ud83d\udc8e Bounty"
    ],
-   "comments": 65,
+   "comments": 66,
    "created_at": "2023-10-02T13:16:21Z",
-   "updated_at": "2027-01-01T09:53:38Z",
+   "updated_at": "2027-01-02T12:43:27Z",
    "assigned": false,
    "score": 1,
    "why": [
@@ -271,37 +299,9 @@
     "-30 39 attempt(s)",
     "+15 0d since activity",
     "+4 $40",
-    "-12 65 comments"
+    "-12 66 comments"
    ],
    "first_seen": "2026-08-31T13:54:38.791784+00:00"
-  },
-  {
-   "url": "https://github.com/arakoodev/EdgeChains/issues/273",
-   "title": "BOUNTY: add support for qdrant vector database in javascript sdk",
-   "repo": "arakoodev/EdgeChains",
-   "stars": 436,
-   "watched": true,
-   "amount": 30.0,
-   "status": "open",
-   "attempts": 73,
-   "has_pr": true,
-   "labels": [
-    "\ud83d\udc8e Bounty"
-   ],
-   "comments": 122,
-   "created_at": "2023-11-26T19:15:36Z",
-   "updated_at": "2026-12-23T14:58:05Z",
-   "assigned": false,
-   "score": 1,
-   "why": [
-    "-35 PR already submitted",
-    "-30 73 attempt(s)",
-    "+8 9d since activity",
-    "+4 $30",
-    "-12 122 comments",
-    "+10 436 stars"
-   ],
-   "first_seen": "2026-10-14T06:44:20.805207+00:00"
   }
  ]
 }
